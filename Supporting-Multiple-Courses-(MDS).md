@@ -12,3 +12,4 @@ Supporting multiple courses on one Classy instance would require:
     * e.g. A staff for `ClassA` should not be able to see/grade a deliverable from `ClassB`
     * This will likely require a restructuring of some of the API end points
   * Student's pages should group and associate deliverables (and their results) with the tags.
+* Student's should be able to link to the "Course Website" though their Student Page
